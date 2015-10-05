@@ -7,8 +7,6 @@
 
 **Connectors**
 
-* Interbaselaz
-* SQLitelaz
 * [Unidac](https://www.devart.com/unidac)
 * [Greyhound](https://github.com/mdbs99/Greyhound)
 * [CeosMW] (https://github.com/jbsolucoes/ceosmw)

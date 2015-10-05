@@ -20,4 +20,4 @@ Please Enjoy!
 
 Best regards,
 
-José Benedito
+JB

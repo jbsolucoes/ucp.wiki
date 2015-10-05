@@ -10,4 +10,4 @@ Follow steps:
 
 Best regards,
 
-José Benedito - www.jbsolucoes.net
+JB

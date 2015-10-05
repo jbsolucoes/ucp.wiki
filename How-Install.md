@@ -1,4 +1,4 @@
-## How Install
+Follow steps:
 
 ```
 1 - Compile pckUserControlRunTime package.

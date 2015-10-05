@@ -4,8 +4,8 @@ This is UserControl Lazarus/FPC version.
 
 Last test on Lazarus 1.4.2 FPC 2.6.4 SVN Revision 49524.
 
-[How to install](https://github.com/jbsolucoes/ucp/wiki/How-Install)
-[Development & Roadmap](https://github.com/jbsolucoes/ucp/wiki/Development_Roadmap)
+* [How to install](https://github.com/jbsolucoes/ucp/wiki/How-Install)
+* [Development & Roadmap](https://github.com/jbsolucoes/ucp/wiki/Development_Roadmap)
 
 Enjoy!
 

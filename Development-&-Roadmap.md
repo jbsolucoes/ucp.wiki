@@ -1,5 +1,6 @@
 * Linux compatible (under development)
 * Recover Password (E-mail)
+* Fix Mail Control
 * Fix Log Control
 * Fix Users Logged
 * Custom Forms Demo

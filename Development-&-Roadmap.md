@@ -10,7 +10,7 @@
 
 * [Unidac](https://www.devart.com/unidac)
 * [Greyhound](https://github.com/mdbs99/Greyhound)
-* [CeosMW] (https://github.com/jbsolucoes/ceosmw)
+* [CeosMW](https://github.com/jbsolucoes/ceosmw)
 * [FIBL](http://sourceforge.net/projects/fibl/)
 * [FBLib](http://fenixsql.googlecode.com/svn/trunk/extras/fblib/)
 

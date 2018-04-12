@@ -1,4 +1,4 @@
-* Linux compatible (under development)
+* _Linux compatible_ OK - Implemented on (https://github.com/jbsolucoes/ucp/commit/8c5777937bce444e74f72fb8460ad3aadcc69d27)
 * Recover Password (E-mail)
 * Fix Mail Control
 * Fix Log Control
